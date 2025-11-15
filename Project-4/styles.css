@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-size: 100%;
+  color: inherit;
+}
+
+body {
+  min-width: 100dvw;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dark-mode-toggle {
+  visibility: hidden;
+}
+
+.dark-mode-label {
+  cursor: pointer;
+  position: absolute;
+  width: 60px;
+  height: 30px;
+  background-color: black;
+  border-radius: 15px;
+}
+
+.dark-mode-circle {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.dark-mode-toggle:checked + .dark-mode-label {
+  background-color: white;
+}
+
+.dark-mode-toggle:checked + .dark-mode-label .dark-mode-circle {
+  transform: translateX(30px);
+  background-color: black;
+}
